@@ -5,7 +5,11 @@ package main
 import (
 	"log"
 
+<<<<<<< HEAD
 	app "example.com/zlob2k/go_021/internal/app"
+=======
+	app "github.com/zlob2k/go_021/internal/app"
+>>>>>>> 61fd084 (commit. all files, Renormalize LF)
 )
 
 func main() {
